@@ -582,8 +582,8 @@
       "score_at_open": 66.1,
       "peak": 1746.2,
       "status": "open",
-      "last": 1746.2,
-      "ret_pct": 0.0
+      "last": NaN,
+      "ret_pct": NaN
     },
     {
       "sym": "TCS",
