@@ -47,10 +47,10 @@
       "target": 168.29,
       "stop": 124.15,
       "score_at_open": 70.9,
-      "peak": 160.29,
+      "peak": 163.86,
       "status": "open",
-      "last": 160.29,
-      "ret_pct": 16.2
+      "last": 163.86,
+      "ret_pct": 18.79
     },
     {
       "sym": "EICHERMOT",
@@ -60,10 +60,10 @@
       "target": 8979.2,
       "stop": 6624.0,
       "score_at_open": 70.7,
-      "peak": 8003.5,
+      "peak": 8137.5,
       "status": "open",
-      "last": NaN,
-      "ret_pct": NaN
+      "last": 8137.5,
+      "ret_pct": 10.56
     },
     {
       "sym": "ONGC",
@@ -99,10 +99,10 @@
       "target": 2259.68,
       "stop": 1666.98,
       "score_at_open": 69.2,
-      "peak": 1865.0,
+      "peak": 1893.1,
       "status": "open",
-      "last": 1777.7,
-      "ret_pct": -4.02
+      "last": 1893.1,
+      "ret_pct": 2.21
     },
     {
       "sym": "INDUSTOWER",
@@ -268,10 +268,10 @@
       "target": 13012.52,
       "stop": 9599.4,
       "score_at_open": 66.2,
-      "peak": 11249.0,
+      "peak": 12208.0,
       "status": "open",
-      "last": 10433.0,
-      "ret_pct": -2.18
+      "last": 12208.0,
+      "ret_pct": 14.46
     },
     {
       "sym": "ABBOTINDIA",
@@ -372,10 +372,10 @@
       "target": 1476.2,
       "stop": 1089.0,
       "score_at_open": 66.2,
-      "peak": 1210.0,
+      "peak": 1399.8,
       "status": "open",
-      "last": 1210.0,
-      "ret_pct": 0.0
+      "last": 1399.8,
+      "ret_pct": 15.69
     },
     {
       "sym": "VEDL",
@@ -502,10 +502,10 @@
       "target": 459.33,
       "stop": 338.85,
       "score_at_open": 69.8,
-      "peak": 410.65,
+      "peak": 417.4,
       "status": "open",
-      "last": NaN,
-      "ret_pct": NaN
+      "last": 417.4,
+      "ret_pct": 10.86
     },
     {
       "sym": "BOSCHLTD",
@@ -515,10 +515,10 @@
       "target": 60451.0,
       "stop": 44595.0,
       "score_at_open": 65.2,
-      "peak": 50500.0,
+      "peak": 53690.0,
       "status": "open",
-      "last": 48830.0,
-      "ret_pct": -1.45
+      "last": 53690.0,
+      "ret_pct": 8.36
     },
     {
       "sym": "IOC",
@@ -541,10 +541,10 @@
       "target": 13517.6,
       "stop": 9972.0,
       "score_at_open": 69.2,
-      "peak": 12158.5,
+      "peak": 12355.0,
       "status": "open",
-      "last": NaN,
-      "ret_pct": NaN
+      "last": 12355.0,
+      "ret_pct": 11.51
     },
     {
       "sym": "PGHH",
@@ -608,8 +608,8 @@
       "score_at_open": 66.2,
       "peak": 149.5,
       "status": "open",
-      "last": NaN,
-      "ret_pct": NaN
+      "last": 148.04,
+      "ret_pct": 1.05
     }
   ],
   "closed": [
