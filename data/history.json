@@ -24902,5 +24902,137 @@
     "target": 1681.77,
     "stop": 1240.65,
     "verify": "verified"
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "intra",
+    "sym": "KOTAKBANK",
+    "score": 75.0,
+    "grade": "B",
+    "entry": 527.85,
+    "target": 547.91,
+    "stop": 517.82,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "intra",
+    "sym": "AXISBANK",
+    "score": 75.0,
+    "grade": "B",
+    "entry": 1445.1,
+    "target": 1500.01,
+    "stop": 1417.64,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "intra",
+    "sym": "DIVISLAB",
+    "score": 75.0,
+    "grade": "B",
+    "entry": 12908.0,
+    "target": 13398.5,
+    "stop": 12662.75,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "intra",
+    "sym": "HINDUNILVR",
+    "score": 68.6,
+    "grade": "B",
+    "entry": 2197.2,
+    "target": 2280.69,
+    "stop": 2155.45,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "intra",
+    "sym": "BAJAJHLDNG",
+    "score": 68.4,
+    "grade": "B",
+    "entry": 12295.0,
+    "target": 12762.21,
+    "stop": 12061.4,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "intra",
+    "sym": "HDFCBANK",
+    "score": 68.2,
+    "grade": "B",
+    "entry": 859.0,
+    "target": 891.64,
+    "stop": 842.68,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "intra",
+    "sym": "ICICIBANK",
+    "score": 67.4,
+    "grade": "B",
+    "entry": 1655.0,
+    "target": 1717.89,
+    "stop": 1623.56,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "intra",
+    "sym": "INFY",
+    "score": 65.2,
+    "grade": "B",
+    "entry": 1170.7,
+    "target": 1215.19,
+    "stop": 1148.46,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "intra",
+    "sym": "BANKINDIA",
+    "score": 65.2,
+    "grade": "B",
+    "entry": 166.0,
+    "target": 172.31,
+    "stop": 162.85,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "intra",
+    "sym": "CANBK",
+    "score": 64.0,
+    "grade": "B",
+    "entry": 129.27,
+    "target": 134.18,
+    "stop": 126.81,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "intra",
+    "sym": "APOLLOHOSP",
+    "score": 63.8,
+    "grade": "B",
+    "entry": 9322.5,
+    "target": 9676.76,
+    "stop": 9145.37,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "intra",
+    "sym": "TRENT",
+    "score": 63.8,
+    "grade": "B",
+    "entry": 3379.9,
+    "target": 3508.34,
+    "stop": 3315.68,
+    "verify": "verified"
   }
 ]

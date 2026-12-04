@@ -34,10 +34,10 @@
       "target": 1220.24,
       "stop": 900.18,
       "score_at_open": 71.0,
-      "peak": 1165.0,
+      "peak": 1170.7,
       "status": "open",
-      "last": 1103.4,
-      "ret_pct": 10.32
+      "last": 1170.7,
+      "ret_pct": 17.05
     },
     {
       "sym": "BANKINDIA",
@@ -47,10 +47,10 @@
       "target": 168.29,
       "stop": 124.15,
       "score_at_open": 70.9,
-      "peak": 164.86,
+      "peak": 166.0,
       "status": "open",
-      "last": 164.86,
-      "ret_pct": 19.52
+      "last": 166.0,
+      "ret_pct": 20.34
     },
     {
       "sym": "EICHERMOT",
@@ -127,8 +127,8 @@
       "score_at_open": 67.1,
       "peak": 133.99,
       "status": "open",
-      "last": 128.38,
-      "ret_pct": 2.71
+      "last": 129.27,
+      "ret_pct": 3.42
     },
     {
       "sym": "ASIANPAINT",
@@ -270,8 +270,8 @@
       "score_at_open": 66.2,
       "peak": 12304.0,
       "status": "open",
-      "last": 12304.0,
-      "ret_pct": 15.36
+      "last": 12295.0,
+      "ret_pct": 15.27
     },
     {
       "sym": "ABBOTINDIA",
@@ -372,10 +372,10 @@
       "target": 1476.2,
       "stop": 1089.0,
       "score_at_open": 66.2,
-      "peak": 1408.8,
+      "peak": 1445.1,
       "status": "open",
-      "last": 1408.8,
-      "ret_pct": 16.43
+      "last": 1445.1,
+      "ret_pct": 19.43
     },
     {
       "sym": "VEDL",
@@ -541,10 +541,10 @@
       "target": 13517.6,
       "stop": 9972.0,
       "score_at_open": 69.2,
-      "peak": 12450.0,
+      "peak": 12908.0,
       "status": "open",
-      "last": 12450.0,
-      "ret_pct": 12.36
+      "last": 12908.0,
+      "ret_pct": 16.5
     },
     {
       "sym": "PGHH",
@@ -610,19 +610,6 @@
       "status": "open",
       "last": 145.7,
       "ret_pct": -0.55
-    },
-    {
-      "sym": "TRENT",
-      "kind": "intra",
-      "opened": "2026-12-03",
-      "entry": 3450.0,
-      "target": 3581.1,
-      "stop": 3384.45,
-      "score_at_open": 82.2,
-      "peak": 3450.0,
-      "status": "open",
-      "last": 3450.0,
-      "ret_pct": 0.0
     },
     {
       "sym": "LODHA",
@@ -923,6 +910,21 @@
       "ret_pct": 23.33,
       "closed": "2026-11-27",
       "final_ret_pct": 23.33
+    },
+    {
+      "sym": "TRENT",
+      "kind": "intra",
+      "opened": "2026-12-03",
+      "entry": 3450.0,
+      "target": 3581.1,
+      "stop": 3384.45,
+      "score_at_open": 82.2,
+      "peak": 3450.0,
+      "status": "stop",
+      "last": 3379.9,
+      "ret_pct": -2.03,
+      "closed": "2026-12-04",
+      "final_ret_pct": -2.03
     }
   ]
 }

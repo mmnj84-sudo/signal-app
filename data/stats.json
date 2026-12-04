@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-03",
-  "open_count": 49,
-  "closed_count": 19,
-  "win_rate": 47.4,
-  "avg_return": 2.03,
+  "updated": "2026-12-04",
+  "open_count": 48,
+  "closed_count": 20,
+  "win_rate": 45.0,
+  "avg_return": 1.82,
   "avg_win": 11.54,
-  "avg_loss": -6.54,
+  "avg_loss": -6.13,
   "best": 26.82,
   "worst": -12.18,
   "by_reason": {
     "target": 5,
-    "stop": 6,
+    "stop": 7,
     "max-hold": 8
   }
 }
