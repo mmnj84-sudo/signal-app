@@ -75,8 +75,8 @@
       "score_at_open": 70.6,
       "peak": 235.86,
       "status": "open",
-      "last": 223.44,
-      "ret_pct": -5.27
+      "last": 222.13,
+      "ret_pct": -5.82
     },
     {
       "sym": "GAIL",
@@ -114,8 +114,8 @@
       "score_at_open": 67.4,
       "peak": 391.2,
       "status": "open",
-      "last": 379.2,
-      "ret_pct": 1.21
+      "last": 376.15,
+      "ret_pct": 0.4
     },
     {
       "sym": "CANBK",
@@ -127,8 +127,8 @@
       "score_at_open": 67.1,
       "peak": 133.99,
       "status": "open",
-      "last": 129.27,
-      "ret_pct": 3.42
+      "last": 131.47,
+      "ret_pct": 5.18
     },
     {
       "sym": "ASIANPAINT",
@@ -218,8 +218,8 @@
       "score_at_open": 65.7,
       "peak": 1814.8,
       "status": "open",
-      "last": 1775.0,
-      "ret_pct": 9.57
+      "last": 1732.7,
+      "ret_pct": 6.96
     },
     {
       "sym": "JSWSTEEL",
@@ -231,8 +231,8 @@
       "score_at_open": 71.4,
       "peak": 1357.1,
       "status": "open",
-      "last": 1318.3,
-      "ret_pct": 6.92
+      "last": 1303.6,
+      "ret_pct": 5.73
     },
     {
       "sym": "HCLTECH",
@@ -296,8 +296,8 @@
       "score_at_open": 65.6,
       "peak": 11040.0,
       "status": "open",
-      "last": 10170.0,
-      "ret_pct": 1.53
+      "last": 10027.0,
+      "ret_pct": 0.1
     },
     {
       "sym": "COALINDIA",
@@ -309,8 +309,8 @@
       "score_at_open": 65.3,
       "peak": 411.65,
       "status": "open",
-      "last": 390.5,
-      "ret_pct": -5.14
+      "last": 387.5,
+      "ret_pct": -5.87
     },
     {
       "sym": "NMDC",
@@ -322,8 +322,8 @@
       "score_at_open": 71.5,
       "peak": 71.8,
       "status": "open",
-      "last": 67.74,
-      "ret_pct": -5.65
+      "last": 67.2,
+      "ret_pct": -6.41
     },
     {
       "sym": "ADANIPOWER",
@@ -335,8 +335,8 @@
       "score_at_open": 67.2,
       "peak": 208.3,
       "status": "open",
-      "last": 200.0,
-      "ret_pct": 7.55
+      "last": 197.0,
+      "ret_pct": 5.94
     },
     {
       "sym": "BRITANNIA",
@@ -387,8 +387,8 @@
       "score_at_open": 78.6,
       "peak": 263.88,
       "status": "open",
-      "last": 239.25,
-      "ret_pct": 1.01
+      "last": 237.9,
+      "ret_pct": 0.44
     },
     {
       "sym": "MUTHOOTFIN",
@@ -400,8 +400,8 @@
       "score_at_open": 77.4,
       "peak": 2932.9,
       "status": "open",
-      "last": 2524.7,
-      "ret_pct": 1.4
+      "last": 2485.2,
+      "ret_pct": -0.18
     },
     {
       "sym": "SIEMENS",
@@ -439,8 +439,8 @@
       "score_at_open": 74.0,
       "peak": 1358.5,
       "status": "open",
-      "last": 1290.0,
-      "ret_pct": 8.41
+      "last": 1294.2,
+      "ret_pct": 8.77
     },
     {
       "sym": "SBICARD",
@@ -452,8 +452,8 @@
       "score_at_open": 70.6,
       "peak": 579.25,
       "status": "open",
-      "last": 562.0,
-      "ret_pct": 4.4
+      "last": 557.95,
+      "ret_pct": 3.65
     },
     {
       "sym": "COLPAL",
@@ -463,10 +463,10 @@
       "target": 1970.91,
       "stop": 1453.95,
       "score_at_open": 69.4,
-      "peak": 1688.0,
+      "peak": 1743.8,
       "status": "open",
-      "last": 1679.0,
-      "ret_pct": 3.93
+      "last": 1743.8,
+      "ret_pct": 7.94
     },
     {
       "sym": "AUBANK",
@@ -476,10 +476,10 @@
       "target": 1060.18,
       "stop": 782.1,
       "score_at_open": 67.2,
-      "peak": 959.0,
+      "peak": 963.0,
       "status": "open",
-      "last": 959.0,
-      "ret_pct": 10.36
+      "last": 963.0,
+      "ret_pct": 10.82
     },
     {
       "sym": "HEROMOTOCO",
@@ -491,8 +491,8 @@
       "score_at_open": 71.2,
       "peak": 5535.0,
       "status": "open",
-      "last": 5360.0,
-      "ret_pct": 5.0
+      "last": 5413.0,
+      "ret_pct": 6.03
     },
     {
       "sym": "BEL",
@@ -530,8 +530,8 @@
       "score_at_open": 67.6,
       "peak": 147.79,
       "status": "open",
-      "last": 141.96,
-      "ret_pct": -1.44
+      "last": 144.31,
+      "ret_pct": 0.19
     },
     {
       "sym": "DIVISLAB",
@@ -543,8 +543,8 @@
       "score_at_open": 69.2,
       "peak": 12908.0,
       "status": "open",
-      "last": 12908.0,
-      "ret_pct": 16.5
+      "last": 12841.0,
+      "ret_pct": 15.89
     },
     {
       "sym": "PGHH",
@@ -569,8 +569,8 @@
       "score_at_open": 65.9,
       "peak": 454.2,
       "status": "open",
-      "last": 442.7,
-      "ret_pct": -1.48
+      "last": 445.15,
+      "ret_pct": -0.93
     },
     {
       "sym": "TECHM",
@@ -595,8 +595,8 @@
       "score_at_open": 66.7,
       "peak": 2600.2,
       "status": "open",
-      "last": 2500.0,
-      "ret_pct": -2.82
+      "last": 2546.0,
+      "ret_pct": -1.03
     },
     {
       "sym": "PNB",
