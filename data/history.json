@@ -26794,5 +26794,192 @@
     "target": NaN,
     "stop": NaN,
     "verify": "unverified"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "intra",
+    "sym": "GAIL",
+    "score": 75.8,
+    "grade": "B",
+    "entry": 201.38,
+    "target": 209.03,
+    "stop": 197.55,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "intra",
+    "sym": "BANKBARODA",
+    "score": 75.0,
+    "grade": "B",
+    "entry": 294.8,
+    "target": 306.0,
+    "stop": 289.2,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "intra",
+    "sym": "CANBK",
+    "score": 70.6,
+    "grade": "B",
+    "entry": 135.8,
+    "target": 140.96,
+    "stop": 133.22,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "intra",
+    "sym": "BANKINDIA",
+    "score": 70.4,
+    "grade": "B",
+    "entry": 178.45,
+    "target": 185.23,
+    "stop": 175.06,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "intra",
+    "sym": "TCS",
+    "score": 68.8,
+    "grade": "B",
+    "entry": 2670.1,
+    "target": 2771.56,
+    "stop": 2619.37,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "intra",
+    "sym": "HCLTECH",
+    "score": 68.8,
+    "grade": "B",
+    "entry": 1556.5,
+    "target": 1615.65,
+    "stop": 1526.93,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "intra",
+    "sym": "BOSCHLTD",
+    "score": 68.6,
+    "grade": "B",
+    "entry": 56820.0,
+    "target": 58979.16,
+    "stop": 55740.42,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "intra",
+    "sym": "NAUKRI",
+    "score": 68.6,
+    "grade": "B",
+    "entry": 1283.0,
+    "target": 1331.75,
+    "stop": 1258.62,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "intra",
+    "sym": "ZYDUSLIFE",
+    "score": 68.0,
+    "grade": "B",
+    "entry": 1249.0,
+    "target": 1296.46,
+    "stop": 1225.27,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "intra",
+    "sym": "MARUTI",
+    "score": 67.2,
+    "grade": "B",
+    "entry": 13659.0,
+    "target": 14178.04,
+    "stop": 13399.48,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "intra",
+    "sym": "INFY",
+    "score": 65.8,
+    "grade": "B",
+    "entry": 1228.0,
+    "target": 1274.66,
+    "stop": 1204.67,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "intra",
+    "sym": "WIPRO",
+    "score": 65.2,
+    "grade": "B",
+    "entry": 200.03,
+    "target": 207.63,
+    "stop": 196.23,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "intra",
+    "sym": "DIVISLAB",
+    "score": 64.6,
+    "grade": "B",
+    "entry": 12733.0,
+    "target": 13216.85,
+    "stop": 12491.07,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "intra",
+    "sym": "GRASIM",
+    "score": 63.6,
+    "grade": "B",
+    "entry": 3171.1,
+    "target": 3291.6,
+    "stop": 3110.85,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "intra",
+    "sym": "BEL",
+    "score": 63.4,
+    "grade": "B",
+    "entry": 419.3,
+    "target": 435.23,
+    "stop": 411.33,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "intra",
+    "sym": "KOTAKBANK",
+    "score": 62.8,
+    "grade": "B",
+    "entry": 510.0,
+    "target": 529.38,
+    "stop": 500.31,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "intra",
+    "sym": "MUTHOOTFIN",
+    "score": 62.0,
+    "grade": "B",
+    "entry": 2567.3,
+    "target": 2664.86,
+    "stop": 2518.52,
+    "verify": "verified"
   }
 ]
