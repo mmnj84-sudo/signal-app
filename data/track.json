@@ -62,8 +62,8 @@
       "score_at_open": 70.6,
       "peak": 201.38,
       "status": "open",
-      "last": 201.38,
-      "ret_pct": 16.61
+      "last": NaN,
+      "ret_pct": NaN
     },
     {
       "sym": "SUNPHARMA",
@@ -361,8 +361,8 @@
       "score_at_open": 77.4,
       "peak": 2932.9,
       "status": "open",
-      "last": 2567.3,
-      "ret_pct": 3.11
+      "last": NaN,
+      "ret_pct": NaN
     },
     {
       "sym": "SIEMENS",
@@ -465,8 +465,8 @@
       "score_at_open": 69.8,
       "peak": 419.3,
       "status": "open",
-      "last": 419.3,
-      "ret_pct": 11.37
+      "last": NaN,
+      "ret_pct": NaN
     },
     {
       "sym": "BOSCHLTD",
@@ -504,8 +504,8 @@
       "score_at_open": 69.2,
       "peak": 12908.0,
       "status": "open",
-      "last": 12733.0,
-      "ret_pct": 14.92
+      "last": NaN,
+      "ret_pct": NaN
     },
     {
       "sym": "PGHH",
@@ -556,8 +556,8 @@
       "score_at_open": 66.7,
       "peak": 2693.0,
       "status": "open",
-      "last": 2670.1,
-      "ret_pct": 3.79
+      "last": NaN,
+      "ret_pct": NaN
     },
     {
       "sym": "PNB",
