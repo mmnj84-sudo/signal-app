@@ -34,10 +34,10 @@
       "target": 8979.2,
       "stop": 6624.0,
       "score_at_open": 70.7,
-      "peak": 8137.5,
+      "peak": 8468.0,
       "status": "open",
-      "last": 8137.5,
-      "ret_pct": 10.56
+      "last": 8468.0,
+      "ret_pct": 15.05
     },
     {
       "sym": "ONGC",
@@ -73,10 +73,10 @@
       "target": 2259.68,
       "stop": 1666.98,
       "score_at_open": 69.2,
-      "peak": 1893.1,
+      "peak": 2008.9,
       "status": "open",
-      "last": 1893.1,
-      "ret_pct": 2.21
+      "last": 2008.9,
+      "ret_pct": 8.46
     },
     {
       "sym": "INDUSTOWER",
@@ -333,10 +333,10 @@
       "target": 1476.2,
       "stop": 1089.0,
       "score_at_open": 66.2,
-      "peak": 1445.1,
+      "peak": 1466.2,
       "status": "open",
-      "last": 1445.1,
-      "ret_pct": 19.43
+      "last": 1466.2,
+      "ret_pct": 21.17
     },
     {
       "sym": "VEDL",
@@ -385,10 +385,10 @@
       "target": 1485.35,
       "stop": 1095.75,
       "score_at_open": 65.0,
-      "peak": 1283.0,
+      "peak": 1287.5,
       "status": "open",
-      "last": 1283.0,
-      "ret_pct": 5.38
+      "last": 1287.5,
+      "ret_pct": 5.75
     },
     {
       "sym": "NESTLEIND",
@@ -463,10 +463,10 @@
       "target": 459.33,
       "stop": 338.85,
       "score_at_open": 69.8,
-      "peak": 419.3,
+      "peak": 422.95,
       "status": "open",
-      "last": NaN,
-      "ret_pct": NaN
+      "last": 422.95,
+      "ret_pct": 12.34
     },
     {
       "sym": "BOSCHLTD",
@@ -476,10 +476,10 @@
       "target": 60451.0,
       "stop": 44595.0,
       "score_at_open": 65.2,
-      "peak": 56820.0,
+      "peak": 58185.0,
       "status": "open",
-      "last": 56820.0,
-      "ret_pct": 14.67
+      "last": 58185.0,
+      "ret_pct": 17.43
     },
     {
       "sym": "IOC",
@@ -534,19 +534,6 @@
       "ret_pct": -1.48
     },
     {
-      "sym": "TECHM",
-      "kind": "long",
-      "opened": "2026-11-20",
-      "entry": 1746.2,
-      "target": 2130.36,
-      "stop": 1571.58,
-      "score_at_open": 66.1,
-      "peak": 1746.2,
-      "status": "open",
-      "last": NaN,
-      "ret_pct": NaN
-    },
-    {
       "sym": "TCS",
       "kind": "long",
       "opened": "2026-11-27",
@@ -556,8 +543,8 @@
       "score_at_open": 66.7,
       "peak": 2693.0,
       "status": "open",
-      "last": NaN,
-      "ret_pct": NaN
+      "last": 2670.3,
+      "ret_pct": 3.8
     },
     {
       "sym": "PNB",
@@ -931,6 +918,21 @@
       "ret_pct": 25.21,
       "closed": "2026-12-11",
       "final_ret_pct": 25.21
+    },
+    {
+      "sym": "TECHM",
+      "kind": "long",
+      "opened": "2026-11-20",
+      "entry": 1746.2,
+      "target": 2130.36,
+      "stop": 1571.58,
+      "score_at_open": 66.1,
+      "peak": 1746.2,
+      "status": "stop",
+      "last": 971.1,
+      "ret_pct": -44.39,
+      "closed": "2026-12-15",
+      "final_ret_pct": -44.39
     }
   ]
 }

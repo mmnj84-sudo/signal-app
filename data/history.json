@@ -27421,5 +27421,192 @@
     "target": NaN,
     "stop": NaN,
     "verify": "unverified"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "intra",
+    "sym": "INDUSINDBK",
+    "score": 75.0,
+    "grade": "B",
+    "entry": 973.6,
+    "target": 1010.6,
+    "stop": 955.1,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "intra",
+    "sym": "TECHM",
+    "score": 74.0,
+    "grade": "B",
+    "entry": 971.1,
+    "target": 1008.0,
+    "stop": 952.65,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "intra",
+    "sym": "AXISBANK",
+    "score": 71.0,
+    "grade": "B",
+    "entry": 1466.2,
+    "target": 1521.92,
+    "stop": 1438.34,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "intra",
+    "sym": "EICHERMOT",
+    "score": 71.0,
+    "grade": "B",
+    "entry": 8468.0,
+    "target": 8789.78,
+    "stop": 8307.11,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "intra",
+    "sym": "MOTHERSON",
+    "score": 69.8,
+    "grade": "B",
+    "entry": 170.07,
+    "target": 176.53,
+    "stop": 166.84,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "intra",
+    "sym": "HCLTECH",
+    "score": 68.0,
+    "grade": "B",
+    "entry": 1535.3,
+    "target": 1593.64,
+    "stop": 1506.13,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "intra",
+    "sym": "CIPLA",
+    "score": 67.4,
+    "grade": "B",
+    "entry": 1518.2,
+    "target": 1575.89,
+    "stop": 1489.35,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "intra",
+    "sym": "SUNPHARMA",
+    "score": 67.2,
+    "grade": "B",
+    "entry": 2008.9,
+    "target": 2085.24,
+    "stop": 1970.73,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "intra",
+    "sym": "TCS",
+    "score": 67.0,
+    "grade": "B",
+    "entry": 2670.3,
+    "target": 2771.77,
+    "stop": 2619.56,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "intra",
+    "sym": "BEL",
+    "score": 65.8,
+    "grade": "B",
+    "entry": 422.95,
+    "target": 439.02,
+    "stop": 414.91,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "intra",
+    "sym": "BANKINDIA",
+    "score": 65.6,
+    "grade": "B",
+    "entry": 175.65,
+    "target": 182.32,
+    "stop": 172.31,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "intra",
+    "sym": "BOSCHLTD",
+    "score": 65.0,
+    "grade": "B",
+    "entry": 58185.0,
+    "target": 60396.03,
+    "stop": 57079.49,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "intra",
+    "sym": "NAUKRI",
+    "score": 65.0,
+    "grade": "B",
+    "entry": 1287.5,
+    "target": 1336.42,
+    "stop": 1263.04,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "intra",
+    "sym": "TORNTPHARM",
+    "score": 64.6,
+    "grade": "B",
+    "entry": 5071.5,
+    "target": 5264.22,
+    "stop": 4975.14,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "intra",
+    "sym": "HDFCLIFE",
+    "score": 64.4,
+    "grade": "B",
+    "entry": 612.2,
+    "target": 635.46,
+    "stop": 600.57,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "intra",
+    "sym": "TITAN",
+    "score": 63.4,
+    "grade": "B",
+    "entry": 4787.2,
+    "target": 4969.11,
+    "stop": 4696.24,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "intra",
+    "sym": "GRASIM",
+    "score": 62.0,
+    "grade": "B",
+    "entry": 3163.9,
+    "target": 3284.13,
+    "stop": 3103.79,
+    "verify": "verified"
   }
 ]
