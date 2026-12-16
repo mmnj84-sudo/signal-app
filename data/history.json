@@ -27608,5 +27608,60 @@
     "target": 3284.13,
     "stop": 3103.79,
     "verify": "verified"
+  },
+  {
+    "date": "2026-12-16",
+    "kind": "intra",
+    "sym": "TORNTPHARM",
+    "score": 67.8,
+    "grade": "B",
+    "entry": 5232.0,
+    "target": 5430.82,
+    "stop": 5132.59,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-16",
+    "kind": "intra",
+    "sym": "SIEMENS",
+    "score": 66.4,
+    "grade": "B",
+    "entry": 3756.1,
+    "target": 3898.83,
+    "stop": 3684.73,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-16",
+    "kind": "intra",
+    "sym": "SUNPHARMA",
+    "score": 65.0,
+    "grade": "B",
+    "entry": 2034.9,
+    "target": 2112.23,
+    "stop": 1996.24,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-16",
+    "kind": "intra",
+    "sym": "EICHERMOT",
+    "score": 63.8,
+    "grade": "B",
+    "entry": 8440.0,
+    "target": 8760.72,
+    "stop": 8279.64,
+    "verify": "verified"
+  },
+  {
+    "date": "2026-12-16",
+    "kind": "intra",
+    "sym": "LT",
+    "score": 63.0,
+    "grade": "B",
+    "entry": 4310.0,
+    "target": 4473.78,
+    "stop": 4228.11,
+    "verify": "verified"
   }
 ]

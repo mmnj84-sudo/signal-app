@@ -36,8 +36,8 @@
       "score_at_open": 70.7,
       "peak": 8468.0,
       "status": "open",
-      "last": 8468.0,
-      "ret_pct": 15.05
+      "last": 8440.0,
+      "ret_pct": 14.67
     },
     {
       "sym": "ONGC",
@@ -73,10 +73,10 @@
       "target": 2259.68,
       "stop": 1666.98,
       "score_at_open": 69.2,
-      "peak": 2008.9,
+      "peak": 2034.9,
       "status": "open",
-      "last": 2008.9,
-      "ret_pct": 8.46
+      "last": 2034.9,
+      "ret_pct": 9.86
     },
     {
       "sym": "INDUSTOWER",
@@ -372,10 +372,10 @@
       "target": 4125.06,
       "stop": 3043.08,
       "score_at_open": 65.6,
-      "peak": 3381.2,
+      "peak": 3756.1,
       "status": "open",
-      "last": 3339.5,
-      "ret_pct": -1.23
+      "last": 3756.1,
+      "ret_pct": 11.09
     },
     {
       "sym": "NAUKRI",

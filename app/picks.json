@@ -1,14 +1,220 @@
 {
-  "asof": "16 Dec 2026, 05:31 IST",
-  "generated_utc": "2026-12-16T00:02:55.132032+00:00",
+  "asof": "16 Dec 2026, 10:13 IST",
+  "generated_utc": "2026-12-16T04:44:07.223536+00:00",
   "health": {
     "ok": true,
     "notes": [
-      "intra: 97 fetched, 4 errors, 0 picks"
+      "intra: 97 fetched, 4 errors, 5 picks"
     ]
   },
   "long": [],
-  "intra": [],
+  "intra": [
+    {
+      "sym": "TORNTPHARM",
+      "name": "TORNTPHARM",
+      "score": 67.8,
+      "grade": [
+        "B",
+        "b"
+      ],
+      "entry": 5232.0,
+      "exit": 5430.82,
+      "stop": 5132.59,
+      "hold": "Same day \u00b7 square off by 15:15",
+      "factors": [
+        [
+          "MACD",
+          10
+        ],
+        [
+          "ADX",
+          10
+        ],
+        [
+          "OBV",
+          9
+        ],
+        [
+          "Vol spike",
+          2
+        ],
+        [
+          "Rel str",
+          10
+        ],
+        [
+          "Stoch",
+          2
+        ]
+      ],
+      "verify": "verified",
+      "verify_note": "price agrees (\u00b10.1%)"
+    },
+    {
+      "sym": "SIEMENS",
+      "name": "SIEMENS",
+      "score": 66.4,
+      "grade": [
+        "B",
+        "b"
+      ],
+      "entry": 3756.1,
+      "exit": 3898.83,
+      "stop": 3684.73,
+      "hold": "Same day \u00b7 square off by 15:15",
+      "factors": [
+        [
+          "MACD",
+          10
+        ],
+        [
+          "ADX",
+          5
+        ],
+        [
+          "OBV",
+          9
+        ],
+        [
+          "Vol spike",
+          5
+        ],
+        [
+          "Rel str",
+          6
+        ],
+        [
+          "Stoch",
+          5
+        ]
+      ],
+      "verify": "verified",
+      "verify_note": "price agrees (\u00b10.1%)"
+    },
+    {
+      "sym": "SUNPHARMA",
+      "name": "SUNPHARMA",
+      "score": 65.0,
+      "grade": [
+        "B",
+        "b"
+      ],
+      "entry": 2034.9,
+      "exit": 2112.23,
+      "stop": 1996.24,
+      "hold": "Same day \u00b7 square off by 15:15",
+      "factors": [
+        [
+          "MACD",
+          10
+        ],
+        [
+          "ADX",
+          8
+        ],
+        [
+          "OBV",
+          9
+        ],
+        [
+          "Vol spike",
+          2
+        ],
+        [
+          "Rel str",
+          10
+        ],
+        [
+          "Stoch",
+          2
+        ]
+      ],
+      "verify": "verified",
+      "verify_note": "price agrees (\u00b10.0%)"
+    },
+    {
+      "sym": "EICHERMOT",
+      "name": "EICHERMOT",
+      "score": 63.8,
+      "grade": [
+        "B",
+        "b"
+      ],
+      "entry": 8440.0,
+      "exit": 8760.72,
+      "stop": 8279.64,
+      "hold": "Same day \u00b7 square off by 15:15",
+      "factors": [
+        [
+          "MACD",
+          10
+        ],
+        [
+          "ADX",
+          10
+        ],
+        [
+          "OBV",
+          9
+        ],
+        [
+          "Vol spike",
+          2
+        ],
+        [
+          "Rel str",
+          6
+        ],
+        [
+          "Stoch",
+          2
+        ]
+      ],
+      "verify": "verified",
+      "verify_note": "price agrees (\u00b10.0%)"
+    },
+    {
+      "sym": "LT",
+      "name": "LT",
+      "score": 63.0,
+      "grade": [
+        "B",
+        "b"
+      ],
+      "entry": 4310.0,
+      "exit": 4473.78,
+      "stop": 4228.11,
+      "hold": "Same day \u00b7 square off by 15:15",
+      "factors": [
+        [
+          "MACD",
+          10
+        ],
+        [
+          "ADX",
+          5
+        ],
+        [
+          "OBV",
+          9
+        ],
+        [
+          "Vol spike",
+          2
+        ],
+        [
+          "Rel str",
+          10
+        ],
+        [
+          "Stoch",
+          2
+        ]
+      ],
+      "verify": "verified",
+      "verify_note": "price agrees (\u00b10.0%)"
+    }
+  ],
   "stats": {
     "updated": "2026-12-16",
     "open_count": 44,
@@ -62,8 +268,8 @@
       "score_at_open": 70.7,
       "peak": 8468.0,
       "status": "open",
-      "last": 8468.0,
-      "ret_pct": 15.05
+      "last": 8440.0,
+      "ret_pct": 14.67
     },
     {
       "sym": "ONGC",
@@ -99,10 +305,10 @@
       "target": 2259.68,
       "stop": 1666.98,
       "score_at_open": 69.2,
-      "peak": 2008.9,
+      "peak": 2034.9,
       "status": "open",
-      "last": 2008.9,
-      "ret_pct": 8.46
+      "last": 2034.9,
+      "ret_pct": 9.86
     },
     {
       "sym": "INDUSTOWER",
@@ -398,10 +604,10 @@
       "target": 4125.06,
       "stop": 3043.08,
       "score_at_open": 65.6,
-      "peak": 3381.2,
+      "peak": 3756.1,
       "status": "open",
-      "last": 3339.5,
-      "ret_pct": -1.23
+      "last": 3756.1,
+      "ret_pct": 11.09
     },
     {
       "sym": "NAUKRI",
