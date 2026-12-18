@@ -23,8 +23,8 @@
       "score_at_open": 72.3,
       "peak": 200.03,
       "status": "open",
-      "last": 187.7,
-      "ret_pct": 14.44
+      "last": 186.8,
+      "ret_pct": 13.89
     },
     {
       "sym": "EICHERMOT",
@@ -49,8 +49,8 @@
       "score_at_open": 70.6,
       "peak": 235.86,
       "status": "open",
-      "last": 215.5,
-      "ret_pct": -8.63
+      "last": 217.0,
+      "ret_pct": -8.0
     },
     {
       "sym": "GAIL",
@@ -62,8 +62,8 @@
       "score_at_open": 70.6,
       "peak": 201.38,
       "status": "open",
-      "last": 187.01,
-      "ret_pct": 8.29
+      "last": 189.53,
+      "ret_pct": 9.75
     },
     {
       "sym": "SUNPHARMA",
@@ -88,8 +88,8 @@
       "score_at_open": 67.4,
       "peak": 391.2,
       "status": "open",
-      "last": 377.0,
-      "ret_pct": 0.63
+      "last": 368.7,
+      "ret_pct": -1.59
     },
     {
       "sym": "CANBK",
@@ -205,8 +205,8 @@
       "score_at_open": 71.4,
       "peak": 1358.6,
       "status": "open",
-      "last": 1312.4,
-      "ret_pct": 6.44
+      "last": 1325.4,
+      "ret_pct": 7.49
     },
     {
       "sym": "ULTRACEMCO",
@@ -257,8 +257,8 @@
       "score_at_open": 65.6,
       "peak": 11040.0,
       "status": "open",
-      "last": 10311.0,
-      "ret_pct": 2.94
+      "last": 10351.0,
+      "ret_pct": 3.33
     },
     {
       "sym": "COALINDIA",
@@ -270,8 +270,8 @@
       "score_at_open": 65.3,
       "peak": 411.65,
       "status": "open",
-      "last": 387.3,
-      "ret_pct": -5.92
+      "last": 388.15,
+      "ret_pct": -5.71
     },
     {
       "sym": "NMDC",
@@ -283,8 +283,8 @@
       "score_at_open": 71.5,
       "peak": 71.8,
       "status": "open",
-      "last": 65.81,
-      "ret_pct": -8.34
+      "last": 66.95,
+      "ret_pct": -6.75
     },
     {
       "sym": "ADANIPOWER",
@@ -296,8 +296,8 @@
       "score_at_open": 67.2,
       "peak": 208.3,
       "status": "open",
-      "last": 191.52,
-      "ret_pct": 2.99
+      "last": 190.12,
+      "ret_pct": 2.24
     },
     {
       "sym": "BRITANNIA",
@@ -348,8 +348,8 @@
       "score_at_open": 78.6,
       "peak": 263.88,
       "status": "open",
-      "last": 226.36,
-      "ret_pct": -4.43
+      "last": 230.74,
+      "ret_pct": -2.58
     },
     {
       "sym": "MUTHOOTFIN",
@@ -361,8 +361,8 @@
       "score_at_open": 77.4,
       "peak": 2932.9,
       "status": "open",
-      "last": 2464.4,
-      "ret_pct": -1.02
+      "last": 2465.0,
+      "ret_pct": -1.0
     },
     {
       "sym": "SIEMENS",
@@ -400,8 +400,8 @@
       "score_at_open": 74.0,
       "peak": 1358.5,
       "status": "open",
-      "last": 1302.0,
-      "ret_pct": 9.42
+      "last": 1318.1,
+      "ret_pct": 10.77
     },
     {
       "sym": "SBICARD",
@@ -413,8 +413,8 @@
       "score_at_open": 70.6,
       "peak": 579.25,
       "status": "open",
-      "last": 560.0,
-      "ret_pct": 4.03
+      "last": 557.85,
+      "ret_pct": 3.63
     },
     {
       "sym": "COLPAL",
@@ -452,8 +452,8 @@
       "score_at_open": 71.2,
       "peak": 5575.0,
       "status": "open",
-      "last": 5253.0,
-      "ret_pct": 2.9
+      "last": 5338.0,
+      "ret_pct": 4.56
     },
     {
       "sym": "BEL",
@@ -491,8 +491,8 @@
       "score_at_open": 67.6,
       "peak": 147.79,
       "status": "open",
-      "last": 142.42,
-      "ret_pct": -1.12
+      "last": 145.0,
+      "ret_pct": 0.67
     },
     {
       "sym": "DIVISLAB",
@@ -517,8 +517,8 @@
       "score_at_open": 68.3,
       "peak": 7060.5,
       "status": "open",
-      "last": 6941.0,
-      "ret_pct": 1.08
+      "last": 6720.5,
+      "ret_pct": -2.13
     },
     {
       "sym": "IRCTC",
@@ -530,8 +530,8 @@
       "score_at_open": 65.9,
       "peak": 454.2,
       "status": "open",
-      "last": 436.5,
-      "ret_pct": -2.86
+      "last": 437.85,
+      "ret_pct": -2.56
     },
     {
       "sym": "TCS",
@@ -543,8 +543,8 @@
       "score_at_open": 66.7,
       "peak": 2693.0,
       "status": "open",
-      "last": 2495.0,
-      "ret_pct": -3.01
+      "last": 2540.0,
+      "ret_pct": -1.26
     },
     {
       "sym": "PNB",
@@ -595,8 +595,8 @@
       "score_at_open": 67.6,
       "peak": 1462.0,
       "status": "open",
-      "last": 1433.5,
-      "ret_pct": -1.95
+      "last": 1446.1,
+      "ret_pct": -1.09
     },
     {
       "sym": "RELIANCE",
@@ -609,6 +609,19 @@
       "peak": 1244.0,
       "status": "open",
       "last": 1244.0,
+      "ret_pct": 0.0
+    },
+    {
+      "sym": "INFY",
+      "kind": "long",
+      "opened": "2026-12-18",
+      "entry": 1098.9,
+      "target": 1340.66,
+      "stop": 989.01,
+      "score_at_open": 68.6,
+      "peak": 1098.9,
+      "status": "open",
+      "last": 1098.9,
       "ret_pct": 0.0
     }
   ],
