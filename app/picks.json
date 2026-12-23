@@ -1,6 +1,6 @@
 {
-  "asof": "23 Dec 2026, 16:40 IST",
-  "generated_utc": "2026-12-23T11:12:22.715096+00:00",
+  "asof": "23 Dec 2026, 22:40 IST",
+  "generated_utc": "2026-12-23T17:11:49.237554+00:00",
   "health": {
     "ok": true,
     "notes": [
@@ -832,7 +832,7 @@
   "intra": [],
   "stats": {
     "updated": "2026-12-23",
-    "open_count": 47,
+    "open_count": 48,
     "closed_count": 25,
     "win_rate": 48.0,
     "avg_return": -0.96,
@@ -1457,6 +1457,19 @@
       "status": "open",
       "last": 1106.0,
       "ret_pct": 0.65
+    },
+    {
+      "sym": "BOSCHLTD",
+      "kind": "long",
+      "opened": "2026-12-23",
+      "entry": 3270.0,
+      "target": 3989.4,
+      "stop": 2943.0,
+      "score_at_open": 71.6,
+      "peak": 3270.0,
+      "status": "open",
+      "last": 3270.0,
+      "ret_pct": 0.0
     }
   ]
 }
