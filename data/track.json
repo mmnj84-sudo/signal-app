@@ -610,6 +610,19 @@
       "status": "open",
       "last": 1106.0,
       "ret_pct": 0.65
+    },
+    {
+      "sym": "BOSCHLTD",
+      "kind": "long",
+      "opened": "2026-12-24",
+      "entry": 2900.0,
+      "target": 3538.0,
+      "stop": 2610.0,
+      "score_at_open": 71.8,
+      "peak": 2900.0,
+      "status": "open",
+      "last": 2900.0,
+      "ret_pct": 0.0
     }
   ],
   "closed": [
