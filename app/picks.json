@@ -1,6 +1,6 @@
 {
-  "asof": "24 Dec 2026, 22:40 IST",
-  "generated_utc": "2026-12-24T17:12:02.175274+00:00",
+  "asof": "25 Dec 2026, 16:50 IST",
+  "generated_utc": "2026-12-25T11:21:28.866448+00:00",
   "health": {
     "ok": true,
     "notes": [
@@ -208,6 +208,47 @@
         [
           "Stoch",
           8
+        ]
+      ],
+      "verify": "verified",
+      "verify_note": "price agrees (\u00b10.0%)"
+    },
+    {
+      "sym": "BOSCHLTD",
+      "name": "BOSCH LIMITED",
+      "score": 76.0,
+      "grade": [
+        "Accumulate",
+        "acc"
+      ],
+      "entry": 2900.0,
+      "exit": 3538.0,
+      "stop": 2610.0,
+      "hold": "12\u201324 months \u00b7 accumulate on dips",
+      "factors": [
+        [
+          "ROE",
+          10
+        ],
+        [
+          "Valuation",
+          10
+        ],
+        [
+          "Earn CAGR",
+          10
+        ],
+        [
+          "Bollinger",
+          4
+        ],
+        [
+          "Support",
+          4
+        ],
+        [
+          "Stoch",
+          5
         ]
       ],
       "verify": "verified",
@@ -454,47 +495,6 @@
         [
           "Stoch",
           8
-        ]
-      ],
-      "verify": "verified",
-      "verify_note": "price agrees (\u00b10.0%)"
-    },
-    {
-      "sym": "BOSCHLTD",
-      "name": "BOSCH LIMITED",
-      "score": 71.8,
-      "grade": [
-        "Accumulate",
-        "acc"
-      ],
-      "entry": 2900.0,
-      "exit": 3538.0,
-      "stop": 2610.0,
-      "hold": "12\u201324 months \u00b7 accumulate on dips",
-      "factors": [
-        [
-          "ROE",
-          10
-        ],
-        [
-          "Valuation",
-          10
-        ],
-        [
-          "Earn CAGR",
-          10
-        ],
-        [
-          "Bollinger",
-          4
-        ],
-        [
-          "Support",
-          4
-        ],
-        [
-          "Stoch",
-          5
         ]
       ],
       "verify": "verified",
@@ -831,7 +831,7 @@
   ],
   "intra": [],
   "stats": {
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "open_count": 48,
     "closed_count": 26,
     "win_rate": 46.2,
