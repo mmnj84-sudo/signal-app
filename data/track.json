@@ -23,8 +23,8 @@
       "score_at_open": 72.3,
       "peak": 200.03,
       "status": "open",
-      "last": 183.24,
-      "ret_pct": 11.72
+      "last": NaN,
+      "ret_pct": NaN
     },
     {
       "sym": "EICHERMOT",
@@ -49,8 +49,8 @@
       "score_at_open": 70.6,
       "peak": 235.86,
       "status": "open",
-      "last": 217.0,
-      "ret_pct": -8.0
+      "last": NaN,
+      "ret_pct": NaN
     },
     {
       "sym": "GAIL",
@@ -62,8 +62,8 @@
       "score_at_open": 70.6,
       "peak": 201.38,
       "status": "open",
-      "last": 181.14,
-      "ret_pct": 4.89
+      "last": NaN,
+      "ret_pct": NaN
     },
     {
       "sym": "SUNPHARMA",
@@ -205,8 +205,8 @@
       "score_at_open": 71.4,
       "peak": 1358.6,
       "status": "open",
-      "last": 1309.9,
-      "ret_pct": 6.24
+      "last": NaN,
+      "ret_pct": NaN
     },
     {
       "sym": "ULTRACEMCO",
@@ -257,8 +257,8 @@
       "score_at_open": 65.6,
       "peak": 11040.0,
       "status": "open",
-      "last": 10340.0,
-      "ret_pct": 3.22
+      "last": NaN,
+      "ret_pct": NaN
     },
     {
       "sym": "COALINDIA",
@@ -270,8 +270,8 @@
       "score_at_open": 65.3,
       "peak": 411.65,
       "status": "open",
-      "last": 384.75,
-      "ret_pct": -6.53
+      "last": NaN,
+      "ret_pct": NaN
     },
     {
       "sym": "NMDC",
@@ -283,8 +283,8 @@
       "score_at_open": 71.5,
       "peak": 71.8,
       "status": "open",
-      "last": 65.2,
-      "ret_pct": -9.19
+      "last": NaN,
+      "ret_pct": NaN
     },
     {
       "sym": "ADANIPOWER",
@@ -296,8 +296,8 @@
       "score_at_open": 67.2,
       "peak": 208.3,
       "status": "open",
-      "last": 188.17,
-      "ret_pct": 1.19
+      "last": NaN,
+      "ret_pct": NaN
     },
     {
       "sym": "BRITANNIA",
@@ -348,8 +348,8 @@
       "score_at_open": 78.6,
       "peak": 263.88,
       "status": "open",
-      "last": 222.4,
-      "ret_pct": -6.1
+      "last": NaN,
+      "ret_pct": NaN
     },
     {
       "sym": "MUTHOOTFIN",
@@ -361,8 +361,8 @@
       "score_at_open": 77.4,
       "peak": 2932.9,
       "status": "open",
-      "last": 2454.5,
-      "ret_pct": -1.42
+      "last": NaN,
+      "ret_pct": NaN
     },
     {
       "sym": "SIEMENS",
@@ -400,8 +400,8 @@
       "score_at_open": 74.0,
       "peak": 1358.5,
       "status": "open",
-      "last": 1293.4,
-      "ret_pct": 8.7
+      "last": NaN,
+      "ret_pct": NaN
     },
     {
       "sym": "SBICARD",
@@ -452,8 +452,8 @@
       "score_at_open": 71.2,
       "peak": 5575.0,
       "status": "open",
-      "last": 5250.0,
-      "ret_pct": 2.84
+      "last": NaN,
+      "ret_pct": NaN
     },
     {
       "sym": "BEL",
@@ -530,8 +530,8 @@
       "score_at_open": 66.7,
       "peak": 2693.0,
       "status": "open",
-      "last": 2492.4,
-      "ret_pct": -3.11
+      "last": NaN,
+      "ret_pct": NaN
     },
     {
       "sym": "PNB",
@@ -582,8 +582,8 @@
       "score_at_open": 67.6,
       "peak": 1462.0,
       "status": "open",
-      "last": 1410.0,
-      "ret_pct": -3.56
+      "last": NaN,
+      "ret_pct": NaN
     },
     {
       "sym": "RELIANCE",
@@ -621,8 +621,8 @@
       "score_at_open": 71.8,
       "peak": 2900.0,
       "status": "open",
-      "last": 2765.0,
-      "ret_pct": -4.66
+      "last": NaN,
+      "ret_pct": NaN
     }
   ],
   "closed": [
