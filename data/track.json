@@ -621,8 +621,8 @@
       "score_at_open": 71.8,
       "peak": 2900.0,
       "status": "open",
-      "last": NaN,
-      "ret_pct": NaN
+      "last": 2800.0,
+      "ret_pct": -3.45
     }
   ],
   "closed": [

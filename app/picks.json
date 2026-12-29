@@ -1,6 +1,6 @@
 {
-  "asof": "29 Dec 2026, 17:30 IST",
-  "generated_utc": "2026-12-29T12:01:59.103641+00:00",
+  "asof": "29 Dec 2026, 23:22 IST",
+  "generated_utc": "2026-12-29T17:53:55.023292+00:00",
   "health": {
     "ok": true,
     "notes": [
@@ -40,6 +40,47 @@
         [
           "Support",
           7
+        ],
+        [
+          "Stoch",
+          8
+        ]
+      ],
+      "verify": "verified",
+      "verify_note": "price agrees (\u00b10.0%)"
+    },
+    {
+      "sym": "BOSCHLTD",
+      "name": "BOSCH LIMITED",
+      "score": 78.4,
+      "grade": [
+        "Accumulate",
+        "acc"
+      ],
+      "entry": 2800.0,
+      "exit": 3416.0,
+      "stop": 2520.0,
+      "hold": "12\u201324 months \u00b7 accumulate on dips",
+      "factors": [
+        [
+          "ROE",
+          10
+        ],
+        [
+          "Valuation",
+          10
+        ],
+        [
+          "Earn CAGR",
+          10
+        ],
+        [
+          "Bollinger",
+          5
+        ],
+        [
+          "Support",
+          5
         ],
         [
           "Stoch",
@@ -786,47 +827,6 @@
       ],
       "verify": "verified",
       "verify_note": "price agrees (\u00b10.0%)"
-    },
-    {
-      "sym": "HCLTECH",
-      "name": "HCL TECHNOLOGIES LTD",
-      "score": 69.5,
-      "grade": [
-        "Accumulate",
-        "acc"
-      ],
-      "entry": 1399.9,
-      "exit": 1707.88,
-      "stop": 1259.91,
-      "hold": "12\u201324 months \u00b7 accumulate on dips",
-      "factors": [
-        [
-          "ROE",
-          10
-        ],
-        [
-          "Valuation",
-          6
-        ],
-        [
-          "Earn CAGR",
-          5
-        ],
-        [
-          "Bollinger",
-          7
-        ],
-        [
-          "Support",
-          5
-        ],
-        [
-          "Stoch",
-          8
-        ]
-      ],
-      "verify": "verified",
-      "verify_note": "price agrees (\u00b10.0%)"
     }
   ],
   "intra": [],
@@ -1468,8 +1468,8 @@
       "score_at_open": 71.8,
       "peak": 2900.0,
       "status": "open",
-      "last": NaN,
-      "ret_pct": NaN
+      "last": 2800.0,
+      "ret_pct": -3.45
     }
   ]
 }
