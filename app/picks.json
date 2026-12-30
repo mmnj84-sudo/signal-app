@@ -1,6 +1,6 @@
 {
-  "asof": "29 Dec 2026, 23:22 IST",
-  "generated_utc": "2026-12-29T17:53:55.023292+00:00",
+  "asof": "30 Dec 2026, 17:04 IST",
+  "generated_utc": "2026-12-30T11:35:45.345275+00:00",
   "health": {
     "ok": true,
     "notes": [
@@ -11,14 +11,14 @@
     {
       "sym": "COALINDIA",
       "name": "COAL INDIA LTD",
-      "score": 83.8,
+      "score": 83.5,
       "grade": [
         "Strong Buy",
         "buy"
       ],
-      "entry": 382.2,
-      "exit": 466.28,
-      "stop": 343.98,
+      "entry": 385.0,
+      "exit": 469.7,
+      "stop": 346.5,
       "hold": "18\u201336 months \u00b7 value + quality",
       "factors": [
         [
@@ -35,7 +35,7 @@
         ],
         [
           "Bollinger",
-          10
+          9
         ],
         [
           "Support",
@@ -43,7 +43,7 @@
         ],
         [
           "Stoch",
-          8
+          7
         ]
       ],
       "verify": "verified",
@@ -52,15 +52,15 @@
     {
       "sym": "BOSCHLTD",
       "name": "BOSCH LIMITED",
-      "score": 78.4,
+      "score": 80.0,
       "grade": [
-        "Accumulate",
-        "acc"
+        "Strong Buy",
+        "buy"
       ],
-      "entry": 2800.0,
-      "exit": 3416.0,
-      "stop": 2520.0,
-      "hold": "12\u201324 months \u00b7 accumulate on dips",
+      "entry": 2805.0,
+      "exit": 3422.1,
+      "stop": 2524.5,
+      "hold": "18\u201336 months \u00b7 value + quality",
       "factors": [
         [
           "ROE",
@@ -81,6 +81,88 @@
         [
           "Support",
           5
+        ],
+        [
+          "Stoch",
+          10
+        ]
+      ],
+      "verify": "verified",
+      "verify_note": "price agrees (\u00b10.0%)"
+    },
+    {
+      "sym": "MUTHOOTFIN",
+      "name": "MUTHOOT FINANCE LIMITED",
+      "score": 79.4,
+      "grade": [
+        "Accumulate",
+        "acc"
+      ],
+      "entry": 2420.0,
+      "exit": 2952.4,
+      "stop": 2178.0,
+      "hold": "12\u201324 months \u00b7 accumulate on dips",
+      "factors": [
+        [
+          "ROE",
+          10
+        ],
+        [
+          "Valuation",
+          10
+        ],
+        [
+          "Earn CAGR",
+          10
+        ],
+        [
+          "Bollinger",
+          10
+        ],
+        [
+          "Support",
+          9
+        ],
+        [
+          "Stoch",
+          8
+        ]
+      ],
+      "verify": "verified",
+      "verify_note": "price agrees (\u00b10.0%)"
+    },
+    {
+      "sym": "ADANIPOWER",
+      "name": "ADANI POWER LTD",
+      "score": 78.6,
+      "grade": [
+        "Accumulate",
+        "acc"
+      ],
+      "entry": 181.1,
+      "exit": 220.94,
+      "stop": 162.99,
+      "hold": "12\u201324 months \u00b7 accumulate on dips",
+      "factors": [
+        [
+          "ROE",
+          10
+        ],
+        [
+          "Valuation",
+          6
+        ],
+        [
+          "Earn CAGR",
+          10
+        ],
+        [
+          "Bollinger",
+          9
+        ],
+        [
+          "Support",
+          9
         ],
         [
           "Stoch",
@@ -93,14 +175,14 @@
     {
       "sym": "VEDL",
       "name": "VEDANTA LIMITED",
-      "score": 76.9,
+      "score": 77.4,
       "grade": [
         "Accumulate",
         "acc"
       ],
-      "entry": 223.0,
-      "exit": 272.06,
-      "stop": 200.7,
+      "entry": 217.39,
+      "exit": 265.22,
+      "stop": 195.65,
       "hold": "12\u201324 months \u00b7 accumulate on dips",
       "factors": [
         [
@@ -117,7 +199,7 @@
         ],
         [
           "Bollinger",
-          7
+          9
         ],
         [
           "Support",
@@ -139,9 +221,9 @@
         "Accumulate",
         "acc"
       ],
-      "entry": 64.85,
-      "exit": 79.12,
-      "stop": 58.36,
+      "entry": 62.56,
+      "exit": 76.32,
+      "stop": 56.3,
       "hold": "12\u201324 months \u00b7 accumulate on dips",
       "factors": [
         [
@@ -173,57 +255,16 @@
       "verify_note": "price agrees (\u00b10.0%)"
     },
     {
-      "sym": "MUTHOOTFIN",
-      "name": "MUTHOOT FINANCE LIMITED",
-      "score": 76.6,
+      "sym": "HEROMOTOCO",
+      "name": "HERO MOTOCORP LIMITED",
+      "score": 75.1,
       "grade": [
         "Accumulate",
         "acc"
       ],
-      "entry": 2490.4,
-      "exit": 3038.29,
-      "stop": 2241.36,
-      "hold": "12\u201324 months \u00b7 accumulate on dips",
-      "factors": [
-        [
-          "ROE",
-          10
-        ],
-        [
-          "Valuation",
-          10
-        ],
-        [
-          "Earn CAGR",
-          10
-        ],
-        [
-          "Bollinger",
-          7
-        ],
-        [
-          "Support",
-          7
-        ],
-        [
-          "Stoch",
-          7
-        ]
-      ],
-      "verify": "verified",
-      "verify_note": "price agrees (\u00b10.0%)"
-    },
-    {
-      "sym": "ADANIPOWER",
-      "name": "ADANI POWER LTD",
-      "score": 75.6,
-      "grade": [
-        "Accumulate",
-        "acc"
-      ],
-      "entry": 186.9,
-      "exit": 228.02,
-      "stop": 168.21,
+      "entry": 5208.0,
+      "exit": 6353.76,
+      "stop": 4687.2,
       "hold": "12\u201324 months \u00b7 accumulate on dips",
       "factors": [
         [
@@ -240,171 +281,7 @@
         ],
         [
           "Bollinger",
-          7
-        ],
-        [
-          "Support",
-          7
-        ],
-        [
-          "Stoch",
-          8
-        ]
-      ],
-      "verify": "verified",
-      "verify_note": "price agrees (\u00b10.0%)"
-    },
-    {
-      "sym": "TCS",
-      "name": "TATA CONSULTANCY SERV LT",
-      "score": 74.1,
-      "grade": [
-        "Accumulate",
-        "acc"
-      ],
-      "entry": 2470.7,
-      "exit": 3014.25,
-      "stop": 2223.63,
-      "hold": "12\u201324 months \u00b7 accumulate on dips",
-      "factors": [
-        [
-          "ROE",
           10
-        ],
-        [
-          "Valuation",
-          6
-        ],
-        [
-          "Earn CAGR",
-          8
-        ],
-        [
-          "Bollinger",
-          9
-        ],
-        [
-          "Support",
-          4
-        ],
-        [
-          "Stoch",
-          8
-        ]
-      ],
-      "verify": "verified",
-      "verify_note": "price agrees (\u00b10.0%)"
-    },
-    {
-      "sym": "GAIL",
-      "name": "GAIL (INDIA) LTD",
-      "score": 73.4,
-      "grade": [
-        "Accumulate",
-        "acc"
-      ],
-      "entry": 179.0,
-      "exit": 218.38,
-      "stop": 161.1,
-      "hold": "12\u201324 months \u00b7 accumulate on dips",
-      "factors": [
-        [
-          "ROE",
-          5
-        ],
-        [
-          "Valuation",
-          10
-        ],
-        [
-          "Earn CAGR",
-          10
-        ],
-        [
-          "Bollinger",
-          9
-        ],
-        [
-          "Support",
-          5
-        ],
-        [
-          "Stoch",
-          8
-        ]
-      ],
-      "verify": "verified",
-      "verify_note": "price agrees (\u00b10.0%)"
-    },
-    {
-      "sym": "WIPRO",
-      "name": "WIPRO LTD",
-      "score": 71.9,
-      "grade": [
-        "Accumulate",
-        "acc"
-      ],
-      "entry": 183.18,
-      "exit": 223.48,
-      "stop": 164.86,
-      "hold": "12\u201324 months \u00b7 accumulate on dips",
-      "factors": [
-        [
-          "ROE",
-          8
-        ],
-        [
-          "Valuation",
-          10
-        ],
-        [
-          "Earn CAGR",
-          2
-        ],
-        [
-          "Bollinger",
-          9
-        ],
-        [
-          "Support",
-          5
-        ],
-        [
-          "Stoch",
-          10
-        ]
-      ],
-      "verify": "verified",
-      "verify_note": "price agrees (\u00b10.0%)"
-    },
-    {
-      "sym": "ONGC",
-      "name": "OIL AND NATURAL GAS CORP.",
-      "score": 71.9,
-      "grade": [
-        "Accumulate",
-        "acc"
-      ],
-      "entry": 216.0,
-      "exit": 263.52,
-      "stop": 194.4,
-      "hold": "12\u201324 months \u00b7 accumulate on dips",
-      "factors": [
-        [
-          "ROE",
-          5
-        ],
-        [
-          "Valuation",
-          10
-        ],
-        [
-          "Earn CAGR",
-          10
-        ],
-        [
-          "Bollinger",
-          7
         ],
         [
           "Support",
@@ -421,14 +298,14 @@
     {
       "sym": "JSWSTEEL",
       "name": "JSW STEEL LIMITED",
-      "score": 71.9,
+      "score": 74.8,
       "grade": [
         "Accumulate",
         "acc"
       ],
-      "entry": 1318.9,
-      "exit": 1609.06,
-      "stop": 1187.01,
+      "entry": 1286.8,
+      "exit": 1569.9,
+      "stop": 1158.12,
       "hold": "12\u201324 months \u00b7 accumulate on dips",
       "factors": [
         [
@@ -445,7 +322,7 @@
         ],
         [
           "Bollinger",
-          7
+          9
         ],
         [
           "Support",
@@ -453,64 +330,23 @@
         ],
         [
           "Stoch",
-          5
+          8
         ]
       ],
       "verify": "verified",
       "verify_note": "price agrees (\u00b10.0%)"
     },
     {
-      "sym": "COLPAL",
-      "name": "COLGATE PALMOLIVE LTD.",
-      "score": 71.5,
+      "sym": "MARICO",
+      "name": "MARICO LIMITED",
+      "score": 74.0,
       "grade": [
         "Accumulate",
         "acc"
       ],
-      "entry": 1593.8,
-      "exit": 1944.44,
-      "stop": 1434.42,
-      "hold": "12\u201324 months \u00b7 accumulate on dips",
-      "factors": [
-        [
-          "ROE",
-          10
-        ],
-        [
-          "Valuation",
-          3
-        ],
-        [
-          "Earn CAGR",
-          2
-        ],
-        [
-          "Bollinger",
-          9
-        ],
-        [
-          "Support",
-          9
-        ],
-        [
-          "Stoch",
-          10
-        ]
-      ],
-      "verify": "verified",
-      "verify_note": "price agrees (\u00b10.0%)"
-    },
-    {
-      "sym": "BEL",
-      "name": "BHARAT ELECTRONICS LTD",
-      "score": 71.2,
-      "grade": [
-        "Accumulate",
-        "acc"
-      ],
-      "entry": 400.0,
-      "exit": 488.0,
-      "stop": 360.0,
+      "entry": 926.1,
+      "exit": 1129.84,
+      "stop": 833.49,
       "hold": "12\u201324 months \u00b7 accumulate on dips",
       "factors": [
         [
@@ -523,11 +359,93 @@
         ],
         [
           "Earn CAGR",
-          8
+          10
         ],
         [
           "Bollinger",
           10
+        ],
+        [
+          "Support",
+          4
+        ],
+        [
+          "Stoch",
+          8
+        ]
+      ],
+      "verify": "verified",
+      "verify_note": "price agrees (\u00b10.0%)"
+    },
+    {
+      "sym": "TCS",
+      "name": "TATA CONSULTANCY SERV LT",
+      "score": 73.6,
+      "grade": [
+        "Accumulate",
+        "acc"
+      ],
+      "entry": 2432.4,
+      "exit": 2967.53,
+      "stop": 2189.16,
+      "hold": "12\u201324 months \u00b7 accumulate on dips",
+      "factors": [
+        [
+          "ROE",
+          10
+        ],
+        [
+          "Valuation",
+          6
+        ],
+        [
+          "Earn CAGR",
+          8
+        ],
+        [
+          "Bollinger",
+          9
+        ],
+        [
+          "Support",
+          5
+        ],
+        [
+          "Stoch",
+          8
+        ]
+      ],
+      "verify": "verified",
+      "verify_note": "price agrees (\u00b10.0%)"
+    },
+    {
+      "sym": "GAIL",
+      "name": "GAIL (INDIA) LTD",
+      "score": 72.9,
+      "grade": [
+        "Accumulate",
+        "acc"
+      ],
+      "entry": 178.88,
+      "exit": 218.23,
+      "stop": 160.99,
+      "hold": "12\u201324 months \u00b7 accumulate on dips",
+      "factors": [
+        [
+          "ROE",
+          5
+        ],
+        [
+          "Valuation",
+          10
+        ],
+        [
+          "Earn CAGR",
+          10
+        ],
+        [
+          "Bollinger",
+          7
         ],
         [
           "Support",
@@ -544,14 +462,14 @@
     {
       "sym": "NESTLEIND",
       "name": "NESTLE INDIA LIMITED",
-      "score": 71.0,
+      "score": 71.5,
       "grade": [
         "Accumulate",
         "acc"
       ],
-      "entry": 1288.9,
-      "exit": 1572.46,
-      "stop": 1160.01,
+      "entry": 1290.1,
+      "exit": 1573.92,
+      "stop": 1161.09,
       "hold": "12\u201324 months \u00b7 accumulate on dips",
       "factors": [
         [
@@ -585,14 +503,14 @@
     {
       "sym": "BAJAJ-AUTO",
       "name": "BAJAJ AUTO LIMITED",
-      "score": 70.7,
+      "score": 70.1,
       "grade": [
         "Accumulate",
         "acc"
       ],
-      "entry": 10437.0,
-      "exit": 12733.14,
-      "stop": 9393.3,
+      "entry": 10400.0,
+      "exit": 12688.0,
+      "stop": 9360.0,
       "hold": "12\u201324 months \u00b7 accumulate on dips",
       "factors": [
         [
@@ -609,7 +527,212 @@
         ],
         [
           "Bollinger",
+          7
+        ],
+        [
+          "Support",
+          5
+        ],
+        [
+          "Stoch",
+          5
+        ]
+      ],
+      "verify": "verified",
+      "verify_note": "price agrees (\u00b10.0%)"
+    },
+    {
+      "sym": "COLPAL",
+      "name": "COLGATE PALMOLIVE LTD.",
+      "score": 69.9,
+      "grade": [
+        "Accumulate",
+        "acc"
+      ],
+      "entry": 1577.4,
+      "exit": 1924.43,
+      "stop": 1419.66,
+      "hold": "12\u201324 months \u00b7 accumulate on dips",
+      "factors": [
+        [
+          "ROE",
+          10
+        ],
+        [
+          "Valuation",
+          3
+        ],
+        [
+          "Earn CAGR",
+          2
+        ],
+        [
+          "Bollinger",
+          9
+        ],
+        [
+          "Support",
+          9
+        ],
+        [
+          "Stoch",
+          8
+        ]
+      ],
+      "verify": "verified",
+      "verify_note": "price agrees (\u00b10.0%)"
+    },
+    {
+      "sym": "HCLTECH",
+      "name": "HCL TECHNOLOGIES LTD",
+      "score": 69.5,
+      "grade": [
+        "Accumulate",
+        "acc"
+      ],
+      "entry": 1397.0,
+      "exit": 1704.34,
+      "stop": 1257.3,
+      "hold": "12\u201324 months \u00b7 accumulate on dips",
+      "factors": [
+        [
+          "ROE",
+          10
+        ],
+        [
+          "Valuation",
           6
+        ],
+        [
+          "Earn CAGR",
+          5
+        ],
+        [
+          "Bollinger",
+          7
+        ],
+        [
+          "Support",
+          5
+        ],
+        [
+          "Stoch",
+          8
+        ]
+      ],
+      "verify": "verified",
+      "verify_note": "price agrees (\u00b10.0%)"
+    },
+    {
+      "sym": "SRF",
+      "name": "SRF LTD",
+      "score": 69.5,
+      "grade": [
+        "Accumulate",
+        "acc"
+      ],
+      "entry": 2457.0,
+      "exit": 2997.54,
+      "stop": 2211.3,
+      "hold": "12\u201324 months \u00b7 accumulate on dips",
+      "factors": [
+        [
+          "ROE",
+          8
+        ],
+        [
+          "Valuation",
+          3
+        ],
+        [
+          "Earn CAGR",
+          10
+        ],
+        [
+          "Bollinger",
+          9
+        ],
+        [
+          "Support",
+          5
+        ],
+        [
+          "Stoch",
+          8
+        ]
+      ],
+      "verify": "verified",
+      "verify_note": "price agrees (\u00b10.0%)"
+    },
+    {
+      "sym": "BEL",
+      "name": "BHARAT ELECTRONICS LTD",
+      "score": 69.2,
+      "grade": [
+        "Accumulate",
+        "acc"
+      ],
+      "entry": 401.2,
+      "exit": 489.46,
+      "stop": 361.08,
+      "hold": "12\u201324 months \u00b7 accumulate on dips",
+      "factors": [
+        [
+          "ROE",
+          10
+        ],
+        [
+          "Valuation",
+          1
+        ],
+        [
+          "Earn CAGR",
+          8
+        ],
+        [
+          "Bollinger",
+          9
+        ],
+        [
+          "Support",
+          4
+        ],
+        [
+          "Stoch",
+          8
+        ]
+      ],
+      "verify": "verified",
+      "verify_note": "price agrees (\u00b10.0%)"
+    },
+    {
+      "sym": "ONGC",
+      "name": "OIL AND NATURAL GAS CORP.",
+      "score": 68.6,
+      "grade": [
+        "Accumulate",
+        "acc"
+      ],
+      "entry": 219.55,
+      "exit": 267.85,
+      "stop": 197.6,
+      "hold": "12\u201324 months \u00b7 accumulate on dips",
+      "factors": [
+        [
+          "ROE",
+          5
+        ],
+        [
+          "Valuation",
+          10
+        ],
+        [
+          "Earn CAGR",
+          10
+        ],
+        [
+          "Bollinger",
+          5
         ],
         [
           "Support",
@@ -624,16 +747,57 @@
       "verify_note": "price agrees (\u00b10.0%)"
     },
     {
+      "sym": "CHOLAFIN",
+      "name": "CHOLAMANDALAM IN & FIN CO",
+      "score": 68.6,
+      "grade": [
+        "Accumulate",
+        "acc"
+      ],
+      "entry": 1712.0,
+      "exit": 2088.64,
+      "stop": 1540.8,
+      "hold": "12\u201324 months \u00b7 accumulate on dips",
+      "factors": [
+        [
+          "ROE",
+          10
+        ],
+        [
+          "Valuation",
+          6
+        ],
+        [
+          "Earn CAGR",
+          10
+        ],
+        [
+          "Bollinger",
+          10
+        ],
+        [
+          "Support",
+          4
+        ],
+        [
+          "Stoch",
+          8
+        ]
+      ],
+      "verify": "verified",
+      "verify_note": "price agrees (\u00b10.0%)"
+    },
+    {
       "sym": "SBICARD",
       "name": "SBI CARDS & PAY SER LTD",
-      "score": 70.1,
+      "score": 68.6,
       "grade": [
         "Accumulate",
         "acc"
       ],
-      "entry": 530.0,
-      "exit": 646.6,
-      "stop": 477.0,
+      "entry": 520.7,
+      "exit": 635.25,
+      "stop": 468.63,
       "hold": "12\u201324 months \u00b7 accumulate on dips",
       "factors": [
         [
@@ -659,170 +823,6 @@
         [
           "Stoch",
           8
-        ]
-      ],
-      "verify": "verified",
-      "verify_note": "price agrees (\u00b10.0%)"
-    },
-    {
-      "sym": "INDUSTOWER",
-      "name": "INDUS TOWERS LIMITED",
-      "score": 70.0,
-      "grade": [
-        "Accumulate",
-        "acc"
-      ],
-      "entry": 359.2,
-      "exit": 438.22,
-      "stop": 323.28,
-      "hold": "12\u201324 months \u00b7 accumulate on dips",
-      "factors": [
-        [
-          "ROE",
-          8
-        ],
-        [
-          "Valuation",
-          10
-        ],
-        [
-          "Earn CAGR",
-          2
-        ],
-        [
-          "Bollinger",
-          9
-        ],
-        [
-          "Support",
-          9
-        ],
-        [
-          "Stoch",
-          10
-        ]
-      ],
-      "verify": "verified",
-      "verify_note": "price agrees (\u00b10.0%)"
-    },
-    {
-      "sym": "IRCTC",
-      "name": "INDIAN RAIL TOUR CORP LTD",
-      "score": 69.9,
-      "grade": [
-        "Accumulate",
-        "acc"
-      ],
-      "entry": 426.65,
-      "exit": 520.51,
-      "stop": 383.98,
-      "hold": "12\u201324 months \u00b7 accumulate on dips",
-      "factors": [
-        [
-          "ROE",
-          10
-        ],
-        [
-          "Valuation",
-          3
-        ],
-        [
-          "Earn CAGR",
-          2
-        ],
-        [
-          "Bollinger",
-          9
-        ],
-        [
-          "Support",
-          9
-        ],
-        [
-          "Stoch",
-          8
-        ]
-      ],
-      "verify": "verified",
-      "verify_note": "price agrees (\u00b10.0%)"
-    },
-    {
-      "sym": "PGHH",
-      "name": "P&G HYGIENE & HEALTH CARE",
-      "score": 69.9,
-      "grade": [
-        "Accumulate",
-        "acc"
-      ],
-      "entry": 6577.5,
-      "exit": 8024.55,
-      "stop": 5919.75,
-      "hold": "12\u201324 months \u00b7 accumulate on dips",
-      "factors": [
-        [
-          "ROE",
-          10
-        ],
-        [
-          "Valuation",
-          3
-        ],
-        [
-          "Earn CAGR",
-          2
-        ],
-        [
-          "Bollinger",
-          9
-        ],
-        [
-          "Support",
-          9
-        ],
-        [
-          "Stoch",
-          10
-        ]
-      ],
-      "verify": "verified",
-      "verify_note": "price agrees (\u00b10.0%)"
-    },
-    {
-      "sym": "HEROMOTOCO",
-      "name": "HERO MOTOCORP LIMITED",
-      "score": 69.7,
-      "grade": [
-        "Accumulate",
-        "acc"
-      ],
-      "entry": 5261.0,
-      "exit": 6418.42,
-      "stop": 4734.9,
-      "hold": "12\u201324 months \u00b7 accumulate on dips",
-      "factors": [
-        [
-          "ROE",
-          10
-        ],
-        [
-          "Valuation",
-          6
-        ],
-        [
-          "Earn CAGR",
-          10
-        ],
-        [
-          "Bollinger",
-          9
-        ],
-        [
-          "Support",
-          5
-        ],
-        [
-          "Stoch",
-          5
         ]
       ],
       "verify": "verified",
@@ -831,18 +831,18 @@
   ],
   "intra": [],
   "stats": {
-    "updated": "2026-12-29",
-    "open_count": 48,
-    "closed_count": 26,
-    "win_rate": 46.2,
-    "avg_return": -1.36,
+    "updated": "2026-12-30",
+    "open_count": 47,
+    "closed_count": 27,
+    "win_rate": 44.4,
+    "avg_return": -1.78,
     "avg_win": 15.1,
-    "avg_loss": -15.46,
+    "avg_loss": -15.29,
     "best": 29.37,
     "worst": -93.4,
     "by_reason": {
       "target": 8,
-      "stop": 10,
+      "stop": 11,
       "max-hold": 8
     }
   },
@@ -896,8 +896,8 @@
       "score_at_open": 70.6,
       "peak": 235.86,
       "status": "open",
-      "last": 216.0,
-      "ret_pct": -8.42
+      "last": 219.55,
+      "ret_pct": -6.92
     },
     {
       "sym": "GAIL",
@@ -909,8 +909,8 @@
       "score_at_open": 70.6,
       "peak": 201.38,
       "status": "open",
-      "last": 179.0,
-      "ret_pct": 3.65
+      "last": 178.88,
+      "ret_pct": 3.58
     },
     {
       "sym": "SUNPHARMA",
@@ -1011,10 +1011,10 @@
       "target": 960.32,
       "stop": 708.44,
       "score_at_open": 67.6,
-      "peak": 925.0,
+      "peak": 926.1,
       "status": "open",
-      "last": NaN,
-      "ret_pct": NaN
+      "last": 926.1,
+      "ret_pct": 17.65
     },
     {
       "sym": "SRF",
@@ -1026,8 +1026,8 @@
       "score_at_open": 67.0,
       "peak": 2525.0,
       "status": "open",
-      "last": 2453.4,
-      "ret_pct": 1.38
+      "last": 2457.0,
+      "ret_pct": 1.52
     },
     {
       "sym": "CHOLAFIN",
@@ -1039,8 +1039,8 @@
       "score_at_open": 65.7,
       "peak": 1814.8,
       "status": "open",
-      "last": 1743.1,
-      "ret_pct": 7.6
+      "last": 1712.0,
+      "ret_pct": 5.68
     },
     {
       "sym": "JSWSTEEL",
@@ -1052,8 +1052,8 @@
       "score_at_open": 71.4,
       "peak": 1358.6,
       "status": "open",
-      "last": 1318.9,
-      "ret_pct": 6.97
+      "last": 1286.8,
+      "ret_pct": 4.36
     },
     {
       "sym": "ULTRACEMCO",
@@ -1104,8 +1104,8 @@
       "score_at_open": 65.6,
       "peak": 11040.0,
       "status": "open",
-      "last": 10437.0,
-      "ret_pct": 4.19
+      "last": 10400.0,
+      "ret_pct": 3.82
     },
     {
       "sym": "COALINDIA",
@@ -1117,21 +1117,8 @@
       "score_at_open": 65.3,
       "peak": 411.65,
       "status": "open",
-      "last": 382.2,
-      "ret_pct": -7.15
-    },
-    {
-      "sym": "NMDC",
-      "kind": "long",
-      "opened": "2026-10-09",
-      "entry": 71.8,
-      "target": 87.6,
-      "stop": 64.62,
-      "score_at_open": 71.5,
-      "peak": 71.8,
-      "status": "open",
-      "last": 64.85,
-      "ret_pct": -9.68
+      "last": 385.0,
+      "ret_pct": -6.47
     },
     {
       "sym": "ADANIPOWER",
@@ -1143,8 +1130,8 @@
       "score_at_open": 67.2,
       "peak": 208.3,
       "status": "open",
-      "last": 186.9,
-      "ret_pct": 0.51
+      "last": 181.1,
+      "ret_pct": -2.61
     },
     {
       "sym": "BRITANNIA",
@@ -1195,8 +1182,8 @@
       "score_at_open": 78.6,
       "peak": 263.88,
       "status": "open",
-      "last": 223.0,
-      "ret_pct": -5.85
+      "last": 217.39,
+      "ret_pct": -8.22
     },
     {
       "sym": "MUTHOOTFIN",
@@ -1208,8 +1195,8 @@
       "score_at_open": 77.4,
       "peak": 2932.9,
       "status": "open",
-      "last": 2490.4,
-      "ret_pct": 0.02
+      "last": 2420.0,
+      "ret_pct": -2.8
     },
     {
       "sym": "SIEMENS",
@@ -1247,8 +1234,8 @@
       "score_at_open": 74.0,
       "peak": 1358.5,
       "status": "open",
-      "last": 1288.9,
-      "ret_pct": 8.32
+      "last": 1290.1,
+      "ret_pct": 8.42
     },
     {
       "sym": "SBICARD",
@@ -1260,8 +1247,8 @@
       "score_at_open": 70.6,
       "peak": 579.25,
       "status": "open",
-      "last": 530.0,
-      "ret_pct": -1.54
+      "last": 520.7,
+      "ret_pct": -3.27
     },
     {
       "sym": "COLPAL",
@@ -1273,8 +1260,8 @@
       "score_at_open": 69.4,
       "peak": 1743.8,
       "status": "open",
-      "last": 1593.8,
-      "ret_pct": -1.34
+      "last": 1577.4,
+      "ret_pct": -2.36
     },
     {
       "sym": "AUBANK",
@@ -1299,8 +1286,8 @@
       "score_at_open": 71.2,
       "peak": 5575.0,
       "status": "open",
-      "last": 5261.0,
-      "ret_pct": 3.06
+      "last": 5208.0,
+      "ret_pct": 2.02
     },
     {
       "sym": "BEL",
@@ -1312,8 +1299,8 @@
       "score_at_open": 69.8,
       "peak": 422.95,
       "status": "open",
-      "last": 400.0,
-      "ret_pct": 6.24
+      "last": 401.2,
+      "ret_pct": 6.56
     },
     {
       "sym": "IOC",
@@ -1377,8 +1364,8 @@
       "score_at_open": 66.7,
       "peak": 2693.0,
       "status": "open",
-      "last": 2470.7,
-      "ret_pct": -3.96
+      "last": 2432.4,
+      "ret_pct": -5.45
     },
     {
       "sym": "PNB",
@@ -1429,8 +1416,8 @@
       "score_at_open": 67.6,
       "peak": 1462.0,
       "status": "open",
-      "last": 1399.9,
-      "ret_pct": -4.25
+      "last": 1397.0,
+      "ret_pct": -4.45
     },
     {
       "sym": "RELIANCE",
@@ -1468,8 +1455,8 @@
       "score_at_open": 71.8,
       "peak": 2900.0,
       "status": "open",
-      "last": 2800.0,
-      "ret_pct": -3.45
+      "last": 2805.0,
+      "ret_pct": -3.28
     }
   ]
 }
