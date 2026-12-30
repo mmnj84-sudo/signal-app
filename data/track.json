@@ -610,6 +610,19 @@
       "status": "open",
       "last": 2805.0,
       "ret_pct": -3.28
+    },
+    {
+      "sym": "NMDC",
+      "kind": "long",
+      "opened": "2026-12-30",
+      "entry": 62.56,
+      "target": 76.32,
+      "stop": 56.3,
+      "score_at_open": 76.8,
+      "peak": 62.56,
+      "status": "open",
+      "last": 62.56,
+      "ret_pct": 0.0
     }
   ],
   "closed": [

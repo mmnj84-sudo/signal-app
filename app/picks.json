@@ -1,6 +1,6 @@
 {
-  "asof": "30 Dec 2026, 17:04 IST",
-  "generated_utc": "2026-12-30T11:35:45.345275+00:00",
+  "asof": "30 Dec 2026, 23:05 IST",
+  "generated_utc": "2026-12-30T17:37:13.402649+00:00",
   "health": {
     "ok": true,
     "notes": [
@@ -44,47 +44,6 @@
         [
           "Stoch",
           7
-        ]
-      ],
-      "verify": "verified",
-      "verify_note": "price agrees (\u00b10.0%)"
-    },
-    {
-      "sym": "BOSCHLTD",
-      "name": "BOSCH LIMITED",
-      "score": 80.0,
-      "grade": [
-        "Strong Buy",
-        "buy"
-      ],
-      "entry": 2805.0,
-      "exit": 3422.1,
-      "stop": 2524.5,
-      "hold": "18\u201336 months \u00b7 value + quality",
-      "factors": [
-        [
-          "ROE",
-          10
-        ],
-        [
-          "Valuation",
-          10
-        ],
-        [
-          "Earn CAGR",
-          10
-        ],
-        [
-          "Bollinger",
-          5
-        ],
-        [
-          "Support",
-          5
-        ],
-        [
-          "Stoch",
-          10
         ]
       ],
       "verify": "verified",
@@ -665,6 +624,47 @@
       "verify_note": "price agrees (\u00b10.0%)"
     },
     {
+      "sym": "BOSCHLTD",
+      "name": "BOSCH LIMITED",
+      "score": 69.2,
+      "grade": [
+        "Accumulate",
+        "acc"
+      ],
+      "entry": 2805.0,
+      "exit": 3422.1,
+      "stop": 2524.5,
+      "hold": "12\u201324 months \u00b7 accumulate on dips",
+      "factors": [
+        [
+          "ROE",
+          10
+        ],
+        [
+          "Valuation",
+          1
+        ],
+        [
+          "Earn CAGR",
+          10
+        ],
+        [
+          "Bollinger",
+          5
+        ],
+        [
+          "Support",
+          5
+        ],
+        [
+          "Stoch",
+          10
+        ]
+      ],
+      "verify": "verified",
+      "verify_note": "price agrees (\u00b10.0%)"
+    },
+    {
       "sym": "BEL",
       "name": "BHARAT ELECTRONICS LTD",
       "score": 69.2,
@@ -832,7 +832,7 @@
   "intra": [],
   "stats": {
     "updated": "2026-12-30",
-    "open_count": 47,
+    "open_count": 48,
     "closed_count": 27,
     "win_rate": 44.4,
     "avg_return": -1.78,
@@ -1457,6 +1457,19 @@
       "status": "open",
       "last": 2805.0,
       "ret_pct": -3.28
+    },
+    {
+      "sym": "NMDC",
+      "kind": "long",
+      "opened": "2026-12-30",
+      "entry": 62.56,
+      "target": 76.32,
+      "stop": 56.3,
+      "score_at_open": 76.8,
+      "peak": 62.56,
+      "status": "open",
+      "last": 62.56,
+      "ret_pct": 0.0
     }
   ]
 }
